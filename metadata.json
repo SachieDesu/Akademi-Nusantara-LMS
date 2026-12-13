@@ -1,0 +1,6 @@
+{
+  "name": "Akademi Nusantara — LMS",
+  "description": "Sistem Manajemen Pembelajaran (LMS) modern dan terintegrasi untuk lembaga kursus mahasiswa dengan kontrol akses berbasis peran (Administrator, Dosen, Mahasiswa, dan Pimpinan).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
